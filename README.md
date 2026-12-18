@@ -10,10 +10,15 @@ A practical, vendor-neutral English handbook for e-commerce sellers, social medi
 | # | Topic | Guide |
 | --- | --- | --- |
 | 01 | Architecture & Fundamentals | [Antidetect Browser vs Incognito Mode & VPN: How Multi-Account Isolation Actually Works](docs/01-antidetect-browser-vs-incognito-and-vpn.md) |
+| 02 | Proxy, DNS & Locale Alignment | [Proxy Exit IP, Timezone & Locale Alignment Checklist](docs/02-proxy-exit-ip-and-timezone-alignment-checklist.md) |
+
+## Utility Scripts
+
+- [`scripts/proxy_locale_check.py`](scripts/proxy_locale_check.py) — Zero-dependency Python 3 CLI tool to verify HTTP/HTTPS/SOCKS5 proxy reachability, exit IP geolocation, and country/timezone/locale alignment before launching a browser profile.
 
 ## Planned Topics
 
-- Per-profile residential proxy setup & exit IP / timezone alignment checklist
 - Managing Amazon, Shopify, and TikTok Shop seller accounts without cookie or IP crossover
+- WebRTC leak debugging notes: STUN/TURN exposure, mDNS candidates, and browser policy flags
 - Cross-device workflows: coordinating desktop and mobile browser profiles safely
 - Team handoffs and encrypted profile locks without sharing raw passwords
