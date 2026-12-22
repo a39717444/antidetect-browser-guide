@@ -11,6 +11,7 @@ A practical, vendor-neutral English handbook for e-commerce sellers, social medi
 | --- | --- | --- |
 | 01 | Architecture & Fundamentals | [Antidetect Browser vs Incognito Mode & VPN: How Multi-Account Isolation Actually Works](docs/01-antidetect-browser-vs-incognito-and-vpn.md) |
 | 02 | Proxy, DNS & Locale Alignment | [Proxy Exit IP, Timezone & Locale Alignment Checklist](docs/02-proxy-exit-ip-and-timezone-alignment-checklist.md) |
+| 03 | E-Commerce Multi-Store Workflow | [Managing Amazon, Shopify, and TikTok Shop Seller Accounts Without Cookie or IP Crossover](docs/03-amazon-shopify-tiktok-shop-cookie-and-ip-isolation.md) |
 
 ## Utility Scripts
 
@@ -18,7 +19,6 @@ A practical, vendor-neutral English handbook for e-commerce sellers, social medi
 
 ## Planned Topics
 
-- Managing Amazon, Shopify, and TikTok Shop seller accounts without cookie or IP crossover
 - WebRTC leak debugging notes: STUN/TURN exposure, mDNS candidates, and browser policy flags
 - Cross-device workflows: coordinating desktop and mobile browser profiles safely
 - Team handoffs and encrypted profile locks without sharing raw passwords
