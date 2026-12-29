@@ -13,6 +13,7 @@ A practical, vendor-neutral English handbook for e-commerce sellers, social medi
 | 02 | Proxy, DNS & Locale Alignment | [Proxy Exit IP, Timezone & Locale Alignment Checklist](docs/02-proxy-exit-ip-and-timezone-alignment-checklist.md) |
 | 03 | E-Commerce Multi-Store Workflow | [Managing Amazon, Shopify, and TikTok Shop Seller Accounts Without Cookie or IP Crossover](docs/03-amazon-shopify-tiktok-shop-cookie-and-ip-isolation.md) |
 | 04 | WebRTC & ICE Leak Debugging | [WebRTC Leak Debugging: STUN/TURN Exposure, mDNS Candidates & Browser Policy Flags](docs/04-webrtc-leak-debugging-and-ice-candidate-checklist.md) |
+| 05 | Cross-Device Coordination | [Cross-Device Workflows: Coordinating Desktop and Mobile Browser Profiles Safely](docs/05-cross-device-desktop-and-mobile-profile-workflows.md) |
 
 ## Utility Scripts
 
@@ -21,6 +22,6 @@ A practical, vendor-neutral English handbook for e-commerce sellers, social medi
 
 ## Planned Topics
 
-- Cross-device workflows: coordinating desktop and mobile browser profiles safely
+- Cookie import/export hygiene and safe cache cleanup without invalidating active logins
 - Team handoffs and encrypted profile locks without sharing raw passwords
 - Canvas, WebGL, and AudioContext diagnostics: reading real noise vs static overrides
