@@ -14,14 +14,16 @@ A practical, vendor-neutral English handbook for e-commerce sellers, social medi
 | 03 | E-Commerce Multi-Store Workflow | [Managing Amazon, Shopify, and TikTok Shop Seller Accounts Without Cookie or IP Crossover](docs/03-amazon-shopify-tiktok-shop-cookie-and-ip-isolation.md) |
 | 04 | WebRTC & ICE Leak Debugging | [WebRTC Leak Debugging: STUN/TURN Exposure, mDNS Candidates & Browser Policy Flags](docs/04-webrtc-leak-debugging-and-ice-candidate-checklist.md) |
 | 05 | Cross-Device Coordination | [Cross-Device Workflows: Coordinating Desktop and Mobile Browser Profiles Safely](docs/05-cross-device-desktop-and-mobile-profile-workflows.md) |
+| 06 | Cookie & Cache Hygiene | [Cookie Storage Boundaries, Netscape/JSON Cookie Hygiene & Safe Cache Cleanup](docs/06-cookie-storage-hygiene-and-safe-cache-cleanup.md) |
 
 ## Utility Scripts
 
 - [`scripts/proxy_locale_check.py`](scripts/proxy_locale_check.py) — Zero-dependency Python 3 CLI tool to verify HTTP/HTTPS/SOCKS5 proxy reachability, exit IP geolocation, and country/timezone/locale alignment before launching a browser profile.
 - [`scripts/webrtc_ice_audit.py`](scripts/webrtc_ice_audit.py) — Zero-dependency Python 3 CLI tool to audit WebRTC SDP/ICE candidate dumps for private/public IP leaks and test direct UDP STUN reachability.
+- [`scripts/cookie_jar_audit.py`](scripts/cookie_jar_audit.py) — Zero-dependency Python 3 CLI tool to validate Netscape `cookies.txt` and JSON cookie exports (`__Host-`/`__Secure-`, `SameSite=None`, millisecond timestamps, expired entries) and detect cross-profile cookie overlap.
 
 ## Planned Topics
 
-- Cookie import/export hygiene and safe cache cleanup without invalidating active logins
 - Team handoffs and encrypted profile locks without sharing raw passwords
 - Canvas, WebGL, and AudioContext diagnostics: reading real noise vs static overrides
+- HTTP/2, TLS JA3/JA4, and Client Hints (`Sec-CH-UA`) consistency debugging checklist
